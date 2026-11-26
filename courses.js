@@ -5,7 +5,7 @@
 
 var SHOP = {
   // Aktueller Udemy-Gutscheincode – wird an alle Kurs-Links angehängt
-  coupon: "LINK-2026-10",
+  coupon: "LINK-2026-11",
 
   // Gutscheinpreis
   price: 12.99,
@@ -39,7 +39,7 @@ var SHOP = {
   // Reihenfolge = Reihenfolge auf der Seite; hint = kleiner Text unter dem Namen
   categories: [
     { id: "virtualisierung", label: "Virtualisierung", hint: "Proxmox · Hyper-V" },
-    { id: "automatisierung", label: "Automatisierung & DevOps", hint: "Ansible · Terraform · Docker" },
+    { id: "automatisierung", label: "Automatisierung & DevOps", hint: "Ansible · Terraform · Docker · Podman" },
     { id: "netzwerk", label: "Netzwerk & Tools", hint: "FortiGate · Jira" },
     { id: "ki", label: "KI", hint: "Claude Code · Codex · lokale LLMs" },
     { id: "windows", label: "Windows & Microsoft", hint: "Server · PowerShell · Azure" },
@@ -59,6 +59,21 @@ var SHOP = {
      listPrice  optional: abweichender Ankerpreis */
   // Reihenfolge: neue Kurse zuerst, dann Gratis, dann nach Verkaeufen (Stand 10/2026)
   courses: [
+    {
+      slug: "proxmox-masterclass-vom-einsteiger-zum-profi",
+      title: "Proxmox Masterclass: Vom Einsteiger zum Profi",
+      img: "pmc-thumbnail-de-sq.png", cats: ["virtualisierung"], isNew: true, level: "Einsteiger bis Profi"
+    },
+    {
+      slug: "jira-confluence-kurs",
+      title: "Jira & Confluence – Atlassian Praxiskurs",
+      img: "jira-confluence-thumbnail-de-sq.png", cats: ["netzwerk"], isNew: true
+    },
+    {
+      slug: "docker-podman-container-praxiskurs",
+      title: "Docker & Podman: Container-Praxiskurs",
+      img: "thumbnail-docker-sq.png", cats: ["automatisierung"], isNew: true
+    },
     {
       slug: "lokale-ki",
       title: "Lokale KI mit Ollama & Open WebUI: Die eigene KI betreiben",
@@ -104,11 +119,6 @@ var SHOP = {
       slug: "claude-code-agentic-engineering-next-level-ki-entwicklung",
       title: "Claude Code & Agentic Engineering: Next-Level KI-Entwicklung",
       img: "claude-code.jpg", cats: ["ki"], bestseller: true
-    },
-    {
-      slug: "jira-confluence-atlassian-praxiskurs",
-      title: "Jira & Confluence – Atlassian Praxiskurs",
-      img: "atlassian.jpg", cats: ["netzwerk"]
     },
     {
       slug: "fortinet-fortigate-firewall-praxiskurs",
