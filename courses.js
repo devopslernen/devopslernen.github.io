@@ -60,6 +60,11 @@ var SHOP = {
   // Reihenfolge: neue Kurse zuerst, dann Gratis, dann nach Verkaeufen (Stand 10/2026)
   courses: [
     {
+      slug: "claude-code-masterclass-vom-einsteiger-zum-profi",
+      title: "Claude Code Masterclass: Vom Einsteiger zum Profi",
+      img: "claude-code-masteclass.png", cats: ["ki"], isNew: true, level: "Einsteiger bis Profi"
+    },
+    {
       slug: "proxmox-masterclass-vom-einsteiger-zum-profi",
       title: "Proxmox Masterclass: Vom Einsteiger zum Profi",
       img: "pmc-thumbnail-de-sq.png", cats: ["virtualisierung"], isNew: true, level: "Einsteiger bis Profi"
